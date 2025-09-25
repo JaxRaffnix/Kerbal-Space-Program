@@ -71,8 +71,14 @@ def write_markdown_checklist(grouped, filename="checklist.md"):
     print(f"Checklist written to {filename}")
 
 
-def write_summary(grouped, filename="summary.md"):
-    """Write a summary table per body with totals: biomes and situations per category."""
+def write_summary(grouped, situations_file="situations.yaml", filename="summary.md"):
+    """Write a summary table per body showing total global + biome activities per situation."""
+    import yaml
+
+    # Load situations.yaml for activity counts
+    with open(situations_file, "r", encoding="utf-8") as f:
+        situations_data = yaml.safe_load(f)
+
     with open(filename, "w", encoding="utf-8") as f:
         total_bodies = len(grouped)
         f.write(f"# KSP Science Checklist Summary\n\n")
@@ -87,44 +93,39 @@ def write_summary(grouped, filename="summary.md"):
 
             # Count all biomes except Global
             total_biomes = len([b for b in biomes.keys() if b != "Global"])
-
-            # Total situations per category
+            # Total situations
             total_global_situations = len(biomes.get("Global", {}))
-            # For Biome, pick any biome since situations are the same for all
             biome_situations = {k: v for k, v in biomes.items() if k != "Global"}
             total_biome_situations = len(next(iter(biome_situations.values()))) if biome_situations else 0
 
             f.write(f"| {body} | {total_biomes} | {total_global_situations} | {total_biome_situations} |\n")
 
         f.write("\n## Detailed Table\n\n")
-        f.write("| Body | Category | Situation | Activities |\n")
-        f.write("|------|---------|-----------|------------|\n")
+        f.write("| Body | Situation | Total Activities | Global Activities | Biome Activities |\n")
+        f.write("|------|-----------|-----------------|-----------------|----------------|\n")
 
         for body in sorted(grouped.keys(), key=lambda b: BODY_ORDER.index(b) if b in BODY_ORDER else 99):
             biomes = grouped[body]
 
-            # Global row
+            # Global + Biome counts per situation
             global_situations = biomes.get("Global", {})
-            for situation in sorted(global_situations.keys(), key=lambda s: SITUATION_ORDER.index(s) if s in SITUATION_ORDER else 99):
-                activities = global_situations[situation]
-                f.write(f"| {body} | Global | {situation} | {len(activities)} |\n")
+            # Take first biome as representative
+            first_biome_activities = None
+            for b in biomes:
+                if b != "Global":
+                    first_biome_activities = biomes[b]
+                    break
 
-            # Biome row (generic)
-            biome_situations = {k: v for k, v in biomes.items() if k != "Global"}
-            if biome_situations:
-                first_biome_activities = next(iter(biome_situations.values()))
-                for situation in sorted(first_biome_activities.keys(), key=lambda s: SITUATION_ORDER.index(s) if s in SITUATION_ORDER else 99):
-                    activities = first_biome_activities[situation]
-                    f.write(f"| {body} | Biome | {situation} | {len(activities)} |\n")
+            for situation in sorted(global_situations.keys(), key=lambda s: SITUATION_ORDER.index(s) if s in SITUATION_ORDER else 99):
+                global_count = len(global_situations[situation])
+                biome_count = len(first_biome_activities[situation]) if first_biome_activities else 0
+                total_count = global_count + biome_count
+
+                f.write(
+                    f"| {body} | {situation} | {total_count} | {global_count} | {biome_count} |\n"
+                )
 
     print(f"Summary written to {filename}")
-
-
-
-
-
-
-
 
 
 

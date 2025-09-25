@@ -27,124 +27,67 @@
 
 ## Detailed Table
 
-| Body | Category | Situation | Activities |
-|------|---------|-----------|------------|
-| Kerbal_Space_Center | Global | Surface: Landed | 1 |
-| Kerbal_Space_Center | Biome | Surface: Landed | 11 |
-| Kerbin | Global | Surface: Landed | 1 |
-| Kerbin | Global | Flying Low | 3 |
-| Kerbin | Global | Flying High | 8 |
-| Kerbin | Global | In Space Low | 9 |
-| Kerbin | Global | In Space High | 11 |
-| Kerbin | Biome | Surface: Landed | 12 |
-| Kerbin | Biome | Surface: Splashed | 10 |
-| Kerbin | Biome | Flying Low | 6 |
-| Kerbin | Biome | Flying High | 1 |
-| Kerbin | Biome | In Space Low | 2 |
-| Kerbin | Biome | In Space High | 1 |
-| Mun | Global | Surface: Landed | 1 |
-| Mun | Global | In Space Low | 9 |
-| Mun | Global | In Space High | 11 |
-| Mun | Biome | Surface: Landed | 11 |
-| Mun | Biome | In Space Low | 2 |
-| Mun | Biome | In Space High | 1 |
-| Minmus | Global | Surface: Landed | 1 |
-| Minmus | Global | In Space Low | 9 |
-| Minmus | Global | In Space High | 11 |
-| Minmus | Biome | Surface: Landed | 11 |
-| Minmus | Biome | In Space Low | 2 |
-| Minmus | Biome | In Space High | 1 |
-| Duna | Global | Surface: Landed | 1 |
-| Duna | Global | Flying Low | 3 |
-| Duna | Global | Flying High | 8 |
-| Duna | Global | In Space Low | 9 |
-| Duna | Global | In Space High | 11 |
-| Duna | Biome | Surface: Landed | 12 |
-| Duna | Biome | Flying Low | 6 |
-| Duna | Biome | Flying High | 1 |
-| Duna | Biome | In Space Low | 2 |
-| Duna | Biome | In Space High | 1 |
-| Ike | Global | Surface: Landed | 1 |
-| Ike | Global | In Space Low | 9 |
-| Ike | Global | In Space High | 11 |
-| Ike | Biome | Surface: Landed | 11 |
-| Ike | Biome | In Space Low | 2 |
-| Ike | Biome | In Space High | 1 |
-| Eve | Global | Surface: Landed | 1 |
-| Eve | Global | Flying Low | 3 |
-| Eve | Global | Flying High | 8 |
-| Eve | Global | In Space Low | 9 |
-| Eve | Global | In Space High | 11 |
-| Eve | Biome | Surface: Landed | 12 |
-| Eve | Biome | Surface: Splashed | 10 |
-| Eve | Biome | Flying Low | 6 |
-| Eve | Biome | Flying High | 1 |
-| Eve | Biome | In Space Low | 2 |
-| Eve | Biome | In Space High | 1 |
-| Gilly | Global | Surface: Landed | 1 |
-| Gilly | Global | In Space Low | 9 |
-| Gilly | Global | In Space High | 11 |
-| Gilly | Biome | Surface: Landed | 11 |
-| Gilly | Biome | In Space Low | 2 |
-| Gilly | Biome | In Space High | 1 |
-| Dres | Global | Surface: Landed | 1 |
-| Dres | Global | In Space Low | 9 |
-| Dres | Global | In Space High | 11 |
-| Dres | Biome | Surface: Landed | 11 |
-| Dres | Biome | In Space Low | 2 |
-| Dres | Biome | In Space High | 1 |
-| Jool | Global | Flying Low | 3 |
-| Jool | Global | Flying High | 8 |
-| Jool | Global | In Space Low | 9 |
-| Jool | Global | In Space High | 11 |
-| Laythe | Global | Surface: Landed | 1 |
-| Laythe | Global | Flying Low | 3 |
-| Laythe | Global | Flying High | 8 |
-| Laythe | Global | In Space Low | 9 |
-| Laythe | Global | In Space High | 11 |
-| Laythe | Biome | Surface: Landed | 12 |
-| Laythe | Biome | Surface: Splashed | 10 |
-| Laythe | Biome | Flying Low | 6 |
-| Laythe | Biome | Flying High | 1 |
-| Laythe | Biome | In Space Low | 2 |
-| Laythe | Biome | In Space High | 1 |
-| Vall | Global | Surface: Landed | 1 |
-| Vall | Global | In Space Low | 9 |
-| Vall | Global | In Space High | 11 |
-| Vall | Biome | Surface: Landed | 11 |
-| Vall | Biome | In Space Low | 2 |
-| Vall | Biome | In Space High | 1 |
-| Tylo | Global | Surface: Landed | 1 |
-| Tylo | Global | In Space Low | 9 |
-| Tylo | Global | In Space High | 11 |
-| Tylo | Biome | Surface: Landed | 11 |
-| Tylo | Biome | In Space Low | 2 |
-| Tylo | Biome | In Space High | 1 |
-| Bop | Global | Surface: Landed | 1 |
-| Bop | Global | In Space Low | 9 |
-| Bop | Global | In Space High | 11 |
-| Bop | Biome | Surface: Landed | 11 |
-| Bop | Biome | In Space Low | 2 |
-| Bop | Biome | In Space High | 1 |
-| Pol | Global | Surface: Landed | 1 |
-| Pol | Global | In Space Low | 9 |
-| Pol | Global | In Space High | 11 |
-| Pol | Biome | Surface: Landed | 11 |
-| Pol | Biome | In Space Low | 2 |
-| Pol | Biome | In Space High | 1 |
-| Eeloo | Global | Surface: Landed | 1 |
-| Eeloo | Global | In Space Low | 9 |
-| Eeloo | Global | In Space High | 11 |
-| Eeloo | Biome | Surface: Landed | 11 |
-| Eeloo | Biome | In Space Low | 2 |
-| Eeloo | Biome | In Space High | 1 |
-| Moho | Global | Surface: Landed | 1 |
-| Moho | Global | In Space Low | 9 |
-| Moho | Global | In Space High | 11 |
-| Moho | Biome | Surface: Landed | 11 |
-| Moho | Biome | In Space Low | 2 |
-| Moho | Biome | In Space High | 1 |
-| Kerbol | Global | Flying Low | 3 |
-| Kerbol | Global | Flying High | 8 |
-| Kerbol | Global | In Space Low | 9 |
-| Kerbol | Global | In Space High | 11 |
+| Body | Situation | Total Activities | Global Activities | Biome Activities |
+|------|-----------|-----------------|-----------------|----------------|
+| Kerbal_Space_Center | Surface: Landed | 12 | 1 | 11 |
+| Kerbin | Surface: Landed | 13 | 1 | 12 |
+| Kerbin | Flying Low | 9 | 3 | 6 |
+| Kerbin | Flying High | 9 | 8 | 1 |
+| Kerbin | In Space Low | 11 | 9 | 2 |
+| Kerbin | In Space High | 12 | 11 | 1 |
+| Mun | Surface: Landed | 12 | 1 | 11 |
+| Mun | In Space Low | 11 | 9 | 2 |
+| Mun | In Space High | 12 | 11 | 1 |
+| Minmus | Surface: Landed | 12 | 1 | 11 |
+| Minmus | In Space Low | 11 | 9 | 2 |
+| Minmus | In Space High | 12 | 11 | 1 |
+| Duna | Surface: Landed | 13 | 1 | 12 |
+| Duna | Flying Low | 9 | 3 | 6 |
+| Duna | Flying High | 9 | 8 | 1 |
+| Duna | In Space Low | 11 | 9 | 2 |
+| Duna | In Space High | 12 | 11 | 1 |
+| Ike | Surface: Landed | 12 | 1 | 11 |
+| Ike | In Space Low | 11 | 9 | 2 |
+| Ike | In Space High | 12 | 11 | 1 |
+| Eve | Surface: Landed | 13 | 1 | 12 |
+| Eve | Flying Low | 9 | 3 | 6 |
+| Eve | Flying High | 9 | 8 | 1 |
+| Eve | In Space Low | 11 | 9 | 2 |
+| Eve | In Space High | 12 | 11 | 1 |
+| Gilly | Surface: Landed | 12 | 1 | 11 |
+| Gilly | In Space Low | 11 | 9 | 2 |
+| Gilly | In Space High | 12 | 11 | 1 |
+| Dres | Surface: Landed | 12 | 1 | 11 |
+| Dres | In Space Low | 11 | 9 | 2 |
+| Dres | In Space High | 12 | 11 | 1 |
+| Jool | Flying Low | 3 | 3 | 0 |
+| Jool | Flying High | 8 | 8 | 0 |
+| Jool | In Space Low | 9 | 9 | 0 |
+| Jool | In Space High | 11 | 11 | 0 |
+| Laythe | Surface: Landed | 13 | 1 | 12 |
+| Laythe | Flying Low | 9 | 3 | 6 |
+| Laythe | Flying High | 9 | 8 | 1 |
+| Laythe | In Space Low | 11 | 9 | 2 |
+| Laythe | In Space High | 12 | 11 | 1 |
+| Vall | Surface: Landed | 12 | 1 | 11 |
+| Vall | In Space Low | 11 | 9 | 2 |
+| Vall | In Space High | 12 | 11 | 1 |
+| Tylo | Surface: Landed | 12 | 1 | 11 |
+| Tylo | In Space Low | 11 | 9 | 2 |
+| Tylo | In Space High | 12 | 11 | 1 |
+| Bop | Surface: Landed | 12 | 1 | 11 |
+| Bop | In Space Low | 11 | 9 | 2 |
+| Bop | In Space High | 12 | 11 | 1 |
+| Pol | Surface: Landed | 12 | 1 | 11 |
+| Pol | In Space Low | 11 | 9 | 2 |
+| Pol | In Space High | 12 | 11 | 1 |
+| Eeloo | Surface: Landed | 12 | 1 | 11 |
+| Eeloo | In Space Low | 11 | 9 | 2 |
+| Eeloo | In Space High | 12 | 11 | 1 |
+| Moho | Surface: Landed | 12 | 1 | 11 |
+| Moho | In Space Low | 11 | 9 | 2 |
+| Moho | In Space High | 12 | 11 | 1 |
+| Kerbol | Flying Low | 3 | 3 | 0 |
+| Kerbol | Flying High | 8 | 8 | 0 |
+| Kerbol | In Space Low | 9 | 9 | 0 |
+| Kerbol | In Space High | 11 | 11 | 0 |
