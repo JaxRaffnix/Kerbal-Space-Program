@@ -1,0 +1,137 @@
+SurfaceLanded:
+  name: "Surface: Landed"
+  requires_atmosphere: false
+  requires_splashed: false
+  global:
+    - EVA Experiments
+  biome:
+    - Atmosphere Analysis
+    - Asteroid Sample
+    - Comet Sample
+    - Crew Report
+    - EVA Report
+    - Gravity Scan
+    - Materials Study
+    - Mystery Goo Observation
+    - Seismic Scan
+    - Surface Sample
+    - Temperature Scan
+    - Atmospheric Pressure Scan
+  not_allowed:
+    - Infrared Telescope
+    - Magnetometer Boom
+
+SurfaceSplashed:
+  name: "Surface: Splashed"
+  requires_atmosphere: false
+  requires_splashed: true
+  global: []
+  biome:
+    - Asteroid Sample
+    - Comet Sample
+    - Crew Report
+    - EVA Report
+    - Materials Study
+    - Mystery Goo Observation
+    - Gravity Scan
+    - Surface Sample
+    - Temperature Scan
+    - Atmospheric Pressure Scan
+  not_allowed:
+    - EVA Experiments
+    - Seismic Scan
+    - Atmosphere Analysis
+    - Infrared Telescope
+    - Magnetometer Boom
+
+FlyingLow:
+  name: "Flying Low"
+  requires_atmosphere: true
+  requires_splashed: false
+  global:
+    - Materials Study
+    - Mystery Goo Observation
+    - Atmospheric Pressure Scan
+  biome:
+    - Atmosphere Analysis
+    - Asteroid Sample
+    - Comet Sample
+    - Crew Report
+    - EVA Report
+    - Temperature Scan
+  not_allowed:
+    - EVA Experiments
+    - Gravity Scan
+    - Infrared Telescope
+    - Magnetometer Boom
+    - Surface Sample
+    - Seismic Scan
+
+FlyingHigh:
+  name: "Flying High"
+  requires_atmosphere: true
+  requires_splashed: false
+  global:
+    - Asteroid Sample
+    - Comet Sample
+    - Crew Report
+    - EVA Report
+    - Materials Study
+    - Mystery Goo Observation
+    - Temperature Scan
+    - Atmospheric Pressure Scan
+  biome:
+    - Atmosphere Analysis
+  not_allowed:
+    - Surface Sample
+    - EVA Experiments
+    - Gravity Scan
+    - Infrared Telescope
+    - Magnetometer Boom
+    - Seismic Scan
+
+InSpaceLow:
+  name: "In Space Low"
+  requires_atmosphere: false
+  requires_splashed: false
+  global:
+    - Asteroid Sample
+    - Comet Sample
+    - Crew Report
+    - EVA Experiments
+    - Materials Study
+    - Mystery Goo Observation
+    - Temperature Scan
+    - Atmospheric Pressure Scan
+    - Magnetometer Boom
+  biome:
+    - EVA Report
+    - Gravity Scan
+  not_allowed:
+    - Surface Sample
+    - Atmosphere Analysis
+    - Infrared Telescope
+    - Seismic Scan
+
+InSpaceHigh:
+  name: "In Space High"
+  requires_atmosphere: false
+  requires_splashed: false
+  global:
+    - Asteroid Sample
+    - Comet Sample
+    - Crew Report
+    - EVA Experiments
+    - EVA Report
+    - Materials Study
+    - Mystery Goo Observation
+    - Temperature Scan
+    - Atmospheric Pressure Scan
+    - Infrared Telescope
+    - Magnetometer Boom
+  biome:
+    - Gravity Scan
+  not_allowed: 
+    - Surface Sample
+    - Seismic Scan
+    - Atmosphere Analysis

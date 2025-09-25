@@ -1,0 +1,137 @@
+Duna:
+  has_atmosphere: true
+  allow_splashed: false
+  landed_only: false
+  biomes:
+    - Craters
+    - Eastern Canyon
+    - Highlands
+    - Lowlands
+    - Midland Canyon
+    - Midland Sea
+    - Midlands
+    - Northeast Basin
+    - Northern Shelf
+    - Polar Craters
+    - Polar Highlands
+    - Poles
+    - Southern Basin
+    - Western Canyon
+
+Eve:
+  has_atmosphere: true
+  allow_splashed: true
+  landed_only: false
+  biomes:
+    - Akatsuki Lake
+    - Crater Lake
+    - Craters (Inaccesible)
+    - Eastern Sea
+    - Explodium Sea
+    - Foothills
+    - Highlands
+    - Impact Ejecta
+    - Lowlands
+    - Midlands
+    - Olympus
+    - Poles
+    - Shallows
+    - Western Sea
+    - Peaks
+
+Kerbal_Space_Center:
+  has_atmosphere: true
+  allow_splashed: false
+  landed_only: true
+  biomes:
+    - KSC
+    - Administration
+    - Astronaut Complex
+    - Baikerbanur LaunchPad
+    - Crawlerway
+    - Flag Pole
+    - Island Airfield
+    - LaunchPad
+    - Mission Control
+    - R&D
+    - R&D Central Building
+    - R&D Corner Lab
+    - R&D Main Building
+    - R&D Observatory
+    - R&D Side Lab
+    - R&D Small Lab
+    - R&D Tanks
+    - R&D Wind Tunnel
+    - Runway
+    - SPH
+    - SPH Main Building
+    - SPH Round Tank
+    - SPH Tanks
+    - SPH Water Tower
+    - Tracking Station
+    - Tracking Station Dish East
+    - Tracking Station Dish Hub
+    - Tracking Station Dish North
+    - Tracking Station Dish South
+    - VAB
+    - VAB Main Building
+    - VAB Pod Memorial
+    - VAB Round Tank
+    - VAB South Complex
+    - VAB Tanks
+    - Woomerang Launch Site
+
+Kerbin:
+  has_atmosphere: true
+  allow_splashed: true
+  landed_only: false
+  biomes:
+    - Badlands
+    - Deserts
+    - Grasslands
+    - Highlands
+    - Ice Caps
+    - Mountains
+    - Northern Ice Shelf
+    - Shores
+    - Southern Ice Shelf
+    - Tundra
+    - Water
+
+Minmus:
+  has_atmosphere: false
+  allow_splashed: false
+  landed_only: false
+  biomes:
+    - Flats
+    - Greater Flats
+    - Lesser Flats
+    - Highlands
+    - Lowlands
+    - Midlands
+    - Poles
+    - Slopes
+    - Great Flats
+
+Mun:
+  has_atmosphere: false
+  allow_splashed: false
+  landed_only: false
+  biomes:
+    - Canyons
+    - East Crater
+    - East Farside Crater
+    - Farside Basin
+    - Farside Crater
+    - Highland Craters
+    - Highlands
+    - Lowlands
+    - Midland Craters
+    - Midlands
+    - Northeast Basin
+    - NorthWest Crater
+    - Poles
+    - Polar Crater
+    - Polar Lowlands
+    - Southwest Crater
+    - Twin Craters
