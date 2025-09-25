@@ -2,7 +2,25 @@ import yaml
 from collections import defaultdict
 
 # Updated body order
-BODY_ORDER = ["Kerbal_Space_Center", "Kerbin", "Mun", "Minmus", "Dune", "Eve"]
+BODY_ORDER = [
+    "Kerbal_Space_Center",
+    "Kerbin",
+    "Mun",
+    "Minmus",
+    "Duna",
+    "Ike",
+    "Eve",
+    "Gilly",
+    "Dres",
+    "Jool",
+    "Laythe",
+    "Vall",
+    "Tylo",
+    "Bop",
+    "Pol",
+    "Eeloo",
+    "Moho",
+]
 SITUATION_ORDER = ["Surface: Landed", "Surface: Splashed", "Flying Low", "Flying High", "In Space Low", "In Space High"]
 
 def generate_grouped_entries():
@@ -15,27 +33,21 @@ def generate_grouped_entries():
     grouped = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
 
     for body, body_data in bodies.items():
-        has_atmosphere = body_data.get("has_atmosphere", False)
-        allow_splashed = body_data.get("allow_splashed", False)
-        landed_only = body_data.get("landed_only", False)
+        allowed_situations = body_data.get("allowed_situations", [])
         biomes = ["Global"] + body_data.get("biomes", [])
 
         for biome in biomes:
             for situation, situation_data in situations.items():
                 situation_name = situation_data.get("name", situation)
-                requires_atmosphere = situation_data.get("requires_atmosphere", False)
-                requires_splashed = situation_data.get("requires_splashed", False)
 
-                if requires_atmosphere and not has_atmosphere:
-                    continue
-                if requires_splashed and not allow_splashed:
-                    continue
-                if landed_only and not situation == "SurfaceLanded":
+                if situation not in allowed_situations:
                     continue
 
                 activities = situation_data.get("global" if biome == "Global" else "biome", [])
-                if not has_atmosphere:
+
+                if "Atmosphere Analysis" in activities and ("FlyingLow" not in allowed_situations and "FlyingHigh" not in allowed_situations):
                     activities = [a for a in activities if a != "Atmosphere Analysis"]
+
 
                 for activity in activities:
                     grouped[body.strip()][biome.strip()][situation_name.strip()].append(activity.strip())
@@ -56,7 +68,67 @@ def write_markdown_checklist(grouped, filename="checklist.md"):
                         f.write(f"- [ ] {activity}\n")
                     f.write("\n")  # newline after situation
 
+    print(f"Checklist written to {filename}")
+
+
+def write_summary(grouped, filename="summary.md"):
+    """Write a summary table per body with totals: biomes and situations per category."""
+    with open(filename, "w", encoding="utf-8") as f:
+        total_bodies = len(grouped)
+        f.write(f"# KSP Science Checklist Summary\n\n")
+        f.write(f"**Total bodies:** {total_bodies}\n\n")
+
+        f.write("## Totals per body\n\n")
+        f.write("| Body | Total Biomes | Global Situations | Biome Situations |\n")
+        f.write("|------|-------------|-----------------|----------------|\n")
+
+        for body in sorted(grouped.keys(), key=lambda b: BODY_ORDER.index(b) if b in BODY_ORDER else 99):
+            biomes = grouped[body]
+
+            # Count all biomes except Global
+            total_biomes = len([b for b in biomes.keys() if b != "Global"])
+
+            # Total situations per category
+            total_global_situations = len(biomes.get("Global", {}))
+            # For Biome, pick any biome since situations are the same for all
+            biome_situations = {k: v for k, v in biomes.items() if k != "Global"}
+            total_biome_situations = len(next(iter(biome_situations.values()))) if biome_situations else 0
+
+            f.write(f"| {body} | {total_biomes} | {total_global_situations} | {total_biome_situations} |\n")
+
+        f.write("\n## Detailed Table\n\n")
+        f.write("| Body | Category | Situation | Activities |\n")
+        f.write("|------|---------|-----------|------------|\n")
+
+        for body in sorted(grouped.keys(), key=lambda b: BODY_ORDER.index(b) if b in BODY_ORDER else 99):
+            biomes = grouped[body]
+
+            # Global row
+            global_situations = biomes.get("Global", {})
+            for situation in sorted(global_situations.keys(), key=lambda s: SITUATION_ORDER.index(s) if s in SITUATION_ORDER else 99):
+                activities = global_situations[situation]
+                f.write(f"| {body} | Global | {situation} | {len(activities)} |\n")
+
+            # Biome row (generic)
+            biome_situations = {k: v for k, v in biomes.items() if k != "Global"}
+            if biome_situations:
+                first_biome_activities = next(iter(biome_situations.values()))
+                for situation in sorted(first_biome_activities.keys(), key=lambda s: SITUATION_ORDER.index(s) if s in SITUATION_ORDER else 99):
+                    activities = first_biome_activities[situation]
+                    f.write(f"| {body} | Biome | {situation} | {len(activities)} |\n")
+
+    print(f"Summary written to {filename}")
+
+
+
+
+
+
+
+
+
 
 # Usage
 grouped_entries = generate_grouped_entries()
 write_markdown_checklist(grouped_entries)
+write_summary(grouped_entries)

@@ -11,7 +11,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -28,7 +27,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -45,7 +43,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -62,7 +59,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -79,7 +75,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -96,7 +91,22 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+### KSC
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -113,7 +123,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -130,7 +139,22 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+### R&D
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -147,7 +171,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -164,7 +187,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -181,7 +203,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -198,7 +219,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -215,7 +235,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -232,7 +251,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -249,7 +267,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -266,7 +283,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -283,7 +299,22 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+### SPH
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -300,7 +331,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -317,7 +347,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -334,7 +363,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -351,7 +379,22 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+### Tracking Station
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -368,7 +411,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -385,7 +427,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -402,7 +443,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -419,7 +459,22 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+### VAB
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -436,7 +491,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -453,7 +507,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -470,7 +523,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -487,7 +539,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -504,7 +555,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -521,7 +571,6 @@
 #### Surface: Landed
 
 - [ ] Asteroid Sample
-- [ ] Atmosphere Analysis
 - [ ] Atmospheric Pressure Scan
 - [ ] Comet Sample
 - [ ] Crew Report
@@ -1882,6 +1931,49 @@
 
 - [ ] EVA Experiments
 
+#### Flying Low
+
+- [ ] Atmospheric Pressure Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+
+#### Flying High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] EVA Report
+- [ ] Infrared Telescope
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
 ### Craters
 
 #### Surface: Landed
@@ -1898,6 +1990,28 @@
 - [ ] Seismic Scan
 - [ ] Surface Sample
 - [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
 
 ### Eastern Canyon
 
@@ -1916,6 +2030,28 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Highlands
 
 #### Surface: Landed
@@ -1933,6 +2069,28 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Lowlands
 
 #### Surface: Landed
@@ -1949,6 +2107,28 @@
 - [ ] Seismic Scan
 - [ ] Surface Sample
 - [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
 
 ### Midland Canyon
 
@@ -1967,6 +2147,28 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Midland Sea
 
 #### Surface: Landed
@@ -1984,6 +2186,28 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Midlands
 
 #### Surface: Landed
@@ -2000,6 +2224,28 @@
 - [ ] Seismic Scan
 - [ ] Surface Sample
 - [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
 
 ### Northeast Basin
 
@@ -2018,6 +2264,28 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Northern Shelf
 
 #### Surface: Landed
@@ -2034,6 +2302,28 @@
 - [ ] Seismic Scan
 - [ ] Surface Sample
 - [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
 
 ### Polar Craters
 
@@ -2052,6 +2342,28 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Polar Highlands
 
 #### Surface: Landed
@@ -2069,6 +2381,28 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Poles
 
 #### Surface: Landed
@@ -2085,6 +2419,28 @@
 - [ ] Seismic Scan
 - [ ] Surface Sample
 - [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
 
 ### Southern Basin
 
@@ -2103,6 +2459,28 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Western Canyon
 
 #### Surface: Landed
@@ -2120,6 +2498,262 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+## Ike
+
+### Global
+
+#### Surface: Landed
+
+- [ ] EVA Experiments
+
+#### In Space Low
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] EVA Report
+- [ ] Infrared Telescope
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+### Central Mountain Range
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Eastern Mountain Ridge
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Lowlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Midlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Polar Lowlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### South Eastern Mountain Range
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### South Pole
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Western Mountain Ridge
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ## Eve
 
 ### Global
@@ -2127,6 +2761,49 @@
 #### Surface: Landed
 
 - [ ] EVA Experiments
+
+#### Flying Low
+
+- [ ] Atmospheric Pressure Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+
+#### Flying High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] EVA Report
+- [ ] Infrared Telescope
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
 
 ### Akatsuki Lake
 
@@ -2145,6 +2822,41 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Crater Lake
 
 #### Surface: Landed
@@ -2161,6 +2873,41 @@
 - [ ] Seismic Scan
 - [ ] Surface Sample
 - [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
 
 ### Craters (Inaccesible)
 
@@ -2179,6 +2926,41 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Eastern Sea
 
 #### Surface: Landed
@@ -2195,6 +2977,41 @@
 - [ ] Seismic Scan
 - [ ] Surface Sample
 - [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
 
 ### Explodium Sea
 
@@ -2213,6 +3030,41 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Foothills
 
 #### Surface: Landed
@@ -2229,6 +3081,41 @@
 - [ ] Seismic Scan
 - [ ] Surface Sample
 - [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
 
 ### Highlands
 
@@ -2247,6 +3134,41 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Impact Ejecta
 
 #### Surface: Landed
@@ -2263,6 +3185,41 @@
 - [ ] Seismic Scan
 - [ ] Surface Sample
 - [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
 
 ### Lowlands
 
@@ -2281,6 +3238,41 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Midlands
 
 #### Surface: Landed
@@ -2297,6 +3289,41 @@
 - [ ] Seismic Scan
 - [ ] Surface Sample
 - [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
 
 ### Olympus
 
@@ -2315,6 +3342,41 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Peaks
 
 #### Surface: Landed
@@ -2331,6 +3393,41 @@
 - [ ] Seismic Scan
 - [ ] Surface Sample
 - [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
 
 ### Poles
 
@@ -2349,6 +3446,41 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Shallows
 
 #### Surface: Landed
@@ -2366,6 +3498,41 @@
 - [ ] Surface Sample
 - [ ] Temperature Scan
 
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
 ### Western Sea
 
 #### Surface: Landed
@@ -2381,5 +3548,2502 @@
 - [ ] Mystery Goo Observation
 - [ ] Seismic Scan
 - [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+## Gilly
+
+### Global
+
+#### Surface: Landed
+
+- [ ] EVA Experiments
+
+#### In Space Low
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] EVA Report
+- [ ] Infrared Telescope
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+### Highlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Lowlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Midlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+## Dres
+
+### Global
+
+#### Surface: Landed
+
+- [ ] EVA Experiments
+
+#### In Space Low
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] EVA Report
+- [ ] Infrared Telescope
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+### Canyons
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Highlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Impact Craters
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Impact Ejecta
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Lowlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Midlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Poles
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Ridges
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+## Jool
+
+### Global
+
+#### Flying Low
+
+- [ ] Atmospheric Pressure Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+
+#### Flying High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] EVA Report
+- [ ] Infrared Telescope
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+## Laythe
+
+### Global
+
+#### Surface: Landed
+
+- [ ] EVA Experiments
+
+#### Flying Low
+
+- [ ] Atmospheric Pressure Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+
+#### Flying High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] EVA Report
+- [ ] Infrared Telescope
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+### Crater Bay
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Crater Island
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Crescent Bay
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Degrasse Sea
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Dunes
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Peaks
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Poles
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Shallows
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Shores
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### The Sagen Sea
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Surface: Splashed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### Flying Low
+
+- [ ] Asteroid Sample
+- [ ] Atmosphere Analysis
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Temperature Scan
+
+#### Flying High
+
+- [ ] Atmosphere Analysis
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+## Vall
+
+### Global
+
+#### Surface: Landed
+
+- [ ] EVA Experiments
+
+#### In Space Low
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] EVA Report
+- [ ] Infrared Telescope
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+### Highlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Lowlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Midlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Mountains
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Northeast Basin
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Northwest Basin
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Poles
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Southern Basin
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Southern Valleys
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+## Tylo
+
+### Global
+
+#### Surface: Landed
+
+- [ ] EVA Experiments
+
+#### In Space Low
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] EVA Report
+- [ ] Infrared Telescope
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+### Gagarin Crater
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Galileio Crater
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Grissom Crater
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Highlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Lowlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Mara
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Midlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Minor Craters
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Tycho Crater
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+## Bop
+
+### Global
+
+#### Surface: Landed
+
+- [ ] EVA Experiments
+
+#### In Space Low
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] EVA Report
+- [ ] Infrared Telescope
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+### Peaks
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Poles
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Ridges
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Slopes
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Valley
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+## Pol
+
+### Global
+
+#### Surface: Landed
+
+- [ ] EVA Experiments
+
+#### In Space Low
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] EVA Report
+- [ ] Infrared Telescope
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+### Highlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Lowlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Midlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Poles
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+## Eeloo
+
+### Global
+
+#### Surface: Landed
+
+- [ ] EVA Experiments
+
+#### In Space Low
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] EVA Report
+- [ ] Infrared Telescope
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+### Babbage Patch
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Craters
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Fragipan
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Highlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Ice Canyons
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Lowlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Midlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Mu Glacier
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Northern Glaciers
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Poles
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Southern Glaciers
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+## Moho
+
+### Global
+
+#### Surface: Landed
+
+- [ ] EVA Experiments
+
+#### In Space Low
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] EVA Report
+- [ ] Infrared Telescope
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+### Canyon
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Central Lowlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Highlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Midlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Minor Craters
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### North Pole
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Northern Sinkhole
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Northern Sinkhole Ridge
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### South Eastern Lowlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### South Pole
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### South Western Lowlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+### Western Lowlands
+
+#### Surface: Landed
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Gravity Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Seismic Scan
+- [ ] Surface Sample
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] EVA Report
+- [ ] Gravity Scan
+
+#### In Space High
+
+- [ ] Gravity Scan
+
+## Kerbol
+
+### Global
+
+#### Flying Low
+
+- [ ] Atmospheric Pressure Scan
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+
+#### Flying High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Report
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space Low
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
+- [ ] Temperature Scan
+
+#### In Space High
+
+- [ ] Asteroid Sample
+- [ ] Atmospheric Pressure Scan
+- [ ] Comet Sample
+- [ ] Crew Report
+- [ ] EVA Experiments
+- [ ] EVA Report
+- [ ] Infrared Telescope
+- [ ] Magnetometer Boom
+- [ ] Materials Study
+- [ ] Mystery Goo Observation
 - [ ] Temperature Scan
 

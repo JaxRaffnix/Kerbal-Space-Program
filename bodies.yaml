@@ -1,7 +1,10 @@
 Duna:
-  has_atmosphere: true
-  allow_splashed: false
-  landed_only: false
+  allowed_situations:
+    - SurfaceLanded
+    - FlyingLow
+    - FlyingHigh
+    - InSpaceLow
+    - InSpaceHigh
   biomes:
     - Craters
     - Eastern Canyon
@@ -19,9 +22,13 @@ Duna:
     - Western Canyon
 
 Eve:
-  has_atmosphere: true
-  allow_splashed: true
-  landed_only: false
+  allowed_situations:
+    - SurfaceLanded
+    - SurfaceSplashed
+    - FlyingLow
+    - FlyingHigh
+    - InSpaceLow
+    - InSpaceHigh
   biomes:
     - Akatsuki Lake
     - Crater Lake
@@ -40,9 +47,8 @@ Eve:
     - Peaks
 
 Kerbal_Space_Center:
-  has_atmosphere: true
-  allow_splashed: false
-  landed_only: true
+  allowed_situations:
+    - SurfaceLanded
   biomes:
     - KSC
     - Administration
@@ -82,9 +88,13 @@ Kerbal_Space_Center:
     - Woomerang Launch Site
 
 Kerbin:
-  has_atmosphere: true
-  allow_splashed: true
-  landed_only: false
+  allowed_situations:
+    - SurfaceLanded
+    - SurfaceSplashed
+    - FlyingLow
+    - FlyingHigh
+    - InSpaceLow
+    - InSpaceHigh
   biomes:
     - Badlands
     - Deserts
@@ -99,9 +109,10 @@ Kerbin:
     - Water
 
 Minmus:
-  has_atmosphere: false
-  allow_splashed: false
-  landed_only: false
+  allowed_situations:
+    - SurfaceLanded
+    - InSpaceLow
+    - InSpaceHigh
   biomes:
     - Flats
     - Greater Flats
@@ -114,9 +125,10 @@ Minmus:
     - Great Flats
 
 Mun:
-  has_atmosphere: false
-  allow_splashed: false
-  landed_only: false
+  allowed_situations:
+    - SurfaceLanded
+    - InSpaceLow
+    - InSpaceHigh
   biomes:
     - Canyons
     - East Crater
@@ -135,3 +147,171 @@ Mun:
     - Polar Lowlands
     - Southwest Crater
     - Twin Craters
+
+Moho:
+  allowed_situations:
+    - SurfaceLanded
+    - InSpaceLow
+    - InSpaceHigh
+  biomes:
+    - Canyon
+    - Central Lowlands
+    - Highlands
+    - Midlands
+    - Minor Craters
+    - North Pole
+    - Northern Sinkhole
+    - Northern Sinkhole Ridge
+    - South Eastern Lowlands
+    - South Pole
+    - South Western Lowlands
+    - Western Lowlands
+
+Gilly:
+  allowed_situations:
+    - SurfaceLanded
+    - InSpaceLow
+    - InSpaceHigh
+  biomes:
+    - Highlands
+    - Lowlands
+    - Midlands
+
+Ike:
+  allowed_situations:
+    - SurfaceLanded
+    - InSpaceLow
+    - InSpaceHigh
+  biomes:
+    - Central Mountain Range
+    - Eastern Mountain Ridge
+    - Lowlands
+    - Midlands
+    - Polar Lowlands
+    - South Eastern Mountain Range
+    - South Pole
+    - Western Mountain Ridge
+
+Dres:
+  allowed_situations:
+    - SurfaceLanded
+    - InSpaceLow
+    - InSpaceHigh
+  biomes:
+    - Canyons
+    - Highlands
+    - Impact Craters
+    - Impact Ejecta
+    - Lowlands
+    - Midlands
+    - Poles
+    - Ridges
+
+Laythe:
+  allowed_situations:
+    - SurfaceLanded
+    - SurfaceSplashed
+    - FlyingLow
+    - FlyingHigh
+    - InSpaceLow
+    - InSpaceHigh
+  biomes:
+    - Crescent Bay
+    - Crater Bay
+    - Crater Island
+    - Degrasse Sea
+    - Dunes
+    - Peaks
+    - Poles
+    - Shores
+    - Shallows
+    - The Sagen Sea
+
+Vall:
+  allowed_situations:
+    - SurfaceLanded
+    - InSpaceLow
+    - InSpaceHigh
+  biomes:
+    - Highlands
+    - Lowlands
+    - Midlands
+    - Mountains
+    - Northeast Basin
+    - Northwest Basin
+    - Poles
+    - Southern Basin
+    - Southern Valleys
+
+Tylo:
+  allowed_situations:
+    - SurfaceLanded
+    - InSpaceLow
+    - InSpaceHigh
+  biomes:
+    - Galileio Crater
+    - Gagarin Crater
+    - Grissom Crater
+    - Highlands
+    - Lowlands
+    - Mara
+    - Midlands
+    - Minor Craters
+    - Tycho Crater
+
+Bop:
+  allowed_situations:
+    - SurfaceLanded
+    - InSpaceLow
+    - InSpaceHigh
+  biomes:
+    - Peaks
+    - Poles
+    - Ridges
+    - Slopes
+    - Valley
+
+Pol:
+  allowed_situations:
+    - SurfaceLanded
+    - InSpaceLow
+    - InSpaceHigh
+  biomes:
+    - Highlands
+    - Lowlands
+    - Midlands
+    - Poles
+
+Eeloo:
+  allowed_situations:
+    - SurfaceLanded
+    - InSpaceLow
+    - InSpaceHigh
+  biomes:
+    - Babbage Patch
+    - Craters
+    - Fragipan
+    - Highlands
+    - Ice Canyons
+    - Lowlands
+    - Midlands
+    - Mu Glacier
+    - Northern Glaciers
+    - Poles
+    - Southern Glaciers
+
+Jool:
+  allowed_situations:
+    - FlyingLow
+    - FlyingHigh
+    - InSpaceLow
+    - InSpaceHigh
+  biomes: []
+
+Kerbol:
+  allowed_situations:
+    - FlyingLow
+    - FlyingHigh
+    - InSpaceLow
+    - InSpaceHigh
+  biomes: []
