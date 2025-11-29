@@ -1,62 +1,14 @@
-Duna:
-  allowed_situations:
-    - SurfaceLanded
-    - FlyingLow
-    - FlyingHigh
-    - InSpaceLow
-    - InSpaceHigh
-  biomes:
-    - Craters
-    - Eastern Canyon
-    - Highlands
-    - Lowlands
-    - Midland Canyon
-    - Midland Sea
-    - Midlands
-    - Northeast Basin
-    - Northern Shelf
-    - Polar Craters
-    - Polar Highlands
-    - Poles
-    - Southern Basin
-    - Western Canyon
-
-Eve:
-  allowed_situations:
-    - SurfaceLanded
-    - SurfaceSplashed
-    - FlyingLow
-    - FlyingHigh
-    - InSpaceLow
-    - InSpaceHigh
-  biomes:
-    - Akatsuki Lake
-    - Crater Lake
-    - Craters (Inaccesible)
-    - Eastern Sea
-    - Explodium Sea
-    - Foothills
-    - Highlands
-    - Impact Ejecta
-    - Lowlands
-    - Midlands
-    - Olympus
-    - Poles
-    - Shallows
-    - Western Sea
-    - Peaks
-
 Kerbal_Space_Center:
   allowed_situations:
     - SurfaceLanded
   biomes:
-    - KSC
     - Administration
     - Astronaut Complex
     - Baikerbanur LaunchPad
     - Crawlerway
     - Flag Pole
     - Island Airfield
+    - KSC
     - LaunchPad
     - Mission Control
     - R&D
@@ -108,22 +60,6 @@ Kerbin:
     - Tundra
     - Water
 
-Minmus:
-  allowed_situations:
-    - SurfaceLanded
-    - InSpaceLow
-    - InSpaceHigh
-  biomes:
-    - Flats
-    - Greater Flats
-    - Lesser Flats
-    - Highlands
-    - Lowlands
-    - Midlands
-    - Poles
-    - Slopes
-    - Great Flats
-
 Mun:
   allowed_situations:
     - SurfaceLanded
@@ -142,40 +78,50 @@ Mun:
     - Midlands
     - Northeast Basin
     - NorthWest Crater
-    - Poles
     - Polar Crater
+    - Poles
     - Polar Lowlands
     - Southwest Crater
     - Twin Craters
 
-Moho:
+Minmus:
   allowed_situations:
     - SurfaceLanded
     - InSpaceLow
     - InSpaceHigh
   biomes:
-    - Canyon
-    - Central Lowlands
-    - Highlands
-    - Midlands
-    - Minor Craters
-    - North Pole
-    - Northern Sinkhole
-    - Northern Sinkhole Ridge
-    - South Eastern Lowlands
-    - South Pole
-    - South Western Lowlands
-    - Western Lowlands
-
-Gilly:
-  allowed_situations:
-    - SurfaceLanded
-    - InSpaceLow
-    - InSpaceHigh
-  biomes:
+    - Flats
+    - Greater Flats
+    - Great Flats
     - Highlands
     - Lowlands
+    - Lesser Flats
     - Midlands
+    - Poles
+    - Slopes
+
+Duna:
+  allowed_situations:
+    - SurfaceLanded
+    - FlyingLow
+    - FlyingHigh
+    - InSpaceLow
+    - InSpaceHigh
+  biomes:
+    - Craters
+    - Eastern Canyon
+    - Highlands
+    - Lowlands
+    - Midland Canyon
+    - Midland Sea
+    - Midlands
+    - Northeast Basin
+    - Northern Shelf
+    - Polar Craters
+    - Polar Highlands
+    - Poles
+    - Southern Basin
+    - Western Canyon
 
 Ike:
   allowed_situations:
@@ -192,6 +138,41 @@ Ike:
     - South Pole
     - Western Mountain Ridge
 
+Eve:
+  allowed_situations:
+    - SurfaceLanded
+    - SurfaceSplashed
+    - FlyingLow
+    - FlyingHigh
+    - InSpaceLow
+    - InSpaceHigh
+  biomes:
+    - Akatsuki Lake
+    - Crater Lake
+    - Craters (Inaccesible)
+    - Eastern Sea
+    - Explodium Sea
+    - Foothills
+    - Highlands
+    - Impact Ejecta
+    - Lowlands
+    - Midlands
+    - Olympus
+    - Peaks
+    - Poles
+    - Shallows
+    - Western Sea
+
+Gilly:
+  allowed_situations:
+    - SurfaceLanded
+    - InSpaceLow
+    - InSpaceHigh
+  biomes:
+    - Highlands
+    - Lowlands
+    - Midlands
+
 Dres:
   allowed_situations:
     - SurfaceLanded
@@ -206,6 +187,14 @@ Dres:
     - Midlands
     - Poles
     - Ridges
+
+Jool:
+  allowed_situations:
+    - FlyingLow
+    - FlyingHigh
+    - InSpaceLow
+    - InSpaceHigh
+  biomes: []
 
 Laythe:
   allowed_situations:
@@ -223,8 +212,8 @@ Laythe:
     - Dunes
     - Peaks
     - Poles
-    - Shores
     - Shallows
+    - Shores
     - The Sagen Sea
 
 Vall:
@@ -300,13 +289,24 @@ Eeloo:
     - Poles
     - Southern Glaciers
 
-Jool:
+Moho:
   allowed_situations:
-    - FlyingLow
-    - FlyingHigh
+    - SurfaceLanded
     - InSpaceLow
     - InSpaceHigh
-  biomes: []
+  biomes:
+    - Canyon
+    - Central Lowlands
+    - Highlands
+    - Midlands
+    - Minor Craters
+    - North Pole
+    - Northern Sinkhole
+    - Northern Sinkhole Ridge
+    - South Eastern Lowlands
+    - South Pole
+    - South Western Lowlands
+    - Western Lowlands
 
 Kerbol:
   allowed_situations:

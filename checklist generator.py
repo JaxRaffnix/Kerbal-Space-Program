@@ -20,6 +20,7 @@ BODY_ORDER = [
     "Pol",
     "Eeloo",
     "Moho",
+    "Kerbol"
 ]
 SITUATION_ORDER = ["Surface: Landed", "Surface: Splashed", "Flying Low", "Flying High", "In Space Low", "In Space High"]
 
